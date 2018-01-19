@@ -9,7 +9,7 @@
 
 ## Vad har du lärt dig/vad var svårt?
 
-Jag har lärt mig
+Jag har lärt mig mer XD. Det är svårt ibland med XD.
 
 ## Vad ska du göra nästa gång?
 
