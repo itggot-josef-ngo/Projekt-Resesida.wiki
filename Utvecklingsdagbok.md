@@ -17,11 +17,11 @@ Jag ska börja göra min layout i html och css.
 
 # 2018-01-26
 
-##Vad har jag gjort idag?
+## Vad har jag gjort idag?
 
 * Jag har fixat min layout i html css och lagt in en header.
 ## Vad har du lärt dig/vad var svårt?
 
-*Jag har lärt mig att använda viewport.
+* Jag har lärt mig att använda viewport.
 ## Vad ska du göra nästa gång?
 * fortsätta lägga in element som meny.
