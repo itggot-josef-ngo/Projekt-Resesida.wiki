@@ -3,6 +3,7 @@
 ## Vad har jag gjort idag?
 
 * Jag har fixat en halv meny.
+* Jag har laddat in fonts från materials.io
 
 ## Vad har du lärt dig/vad vart svårt?
 * Det var lite krångligt med menyn när man skulle blanda in fonts och javascript men det löser sig.
