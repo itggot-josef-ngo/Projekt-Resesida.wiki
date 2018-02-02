@@ -1,3 +1,15 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+* Jag har fixat en halv meny.
+
+## Vad har du lärt dig/vad vart svårt?
+* Det var lite krångligt med menyn när man skulle blanda in fonts och javascript men det löser sig.
+
+## Vad ska du göra nästa gång?
+* Fixa menyn.
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
