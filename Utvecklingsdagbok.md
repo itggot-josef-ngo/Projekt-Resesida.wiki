@@ -4,6 +4,7 @@
 
 * Jag har fixat en halv meny.
 * Jag har laddat in fonts från materials.io
+* Fixat layouten så den stämmer mer överens med prototypen.
 
 ## Vad har du lärt dig/vad vart svårt?
 * Det var lite krångligt med menyn när man skulle blanda in fonts och javascript men det löser sig.
