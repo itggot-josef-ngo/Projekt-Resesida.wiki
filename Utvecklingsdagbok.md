@@ -1,3 +1,16 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+* Jag har fixat min meny med javascript så att den togglar classer.
+* Jag har fixat så att min header/meny är fixed så att de syns även när man scrollar.
+
+## Vad har du lärt dig/vad vart svårt?
+* Jag lärde mig mer om att toggla classer med javascript och om position:fixed;
+
+## Vad ska du göra nästa gång?
+* Jag ska fixa layouten så den blir mer lik min design.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
