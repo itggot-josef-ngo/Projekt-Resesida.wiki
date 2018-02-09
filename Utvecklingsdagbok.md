@@ -10,7 +10,7 @@
 * Det var lite krångligt med menyn när man skulle blanda in fonts och javascript men det löser sig.
 
 ## Vad ska du göra nästa gång?
-* Fixa menyn.
+* Fixa menyn genom att använda javascript för att toggla show class.
 
 # 2018-01-26
 
