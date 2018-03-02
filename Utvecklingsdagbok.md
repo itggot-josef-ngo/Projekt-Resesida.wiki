@@ -1,3 +1,15 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+* Jag har försökt fixa min transition med menyn.
+
+## Vad har du lärt dig/vad vart svårt?
+* Det var väldigt svårt att få in en transition som funkade. När det ena funkade slutade det andra att fungera. T.ex min text försvann när min transition började fungera.
+
+## Vad ska du göra nästa gång?
+* Jag ska försöka fixa min layout och sen göra så att min transition fungerar med text.
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
