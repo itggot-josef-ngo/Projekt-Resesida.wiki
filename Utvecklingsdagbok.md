@@ -1,3 +1,18 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+* Jag har fixat min meny med transition så att jag kan lägga in bilder behandlade i ps.
+
+## Vad har du lärt dig/vad vart svårt?
+* Jag har lärt mig att det är bra att nesta element i html/css.
+
+## Vad ska du göra nästa gång?
+* Jag ska fixa en bild och behandla i ps.
+
+
+
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
